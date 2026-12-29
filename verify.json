@@ -1,0 +1,6 @@
+{
+  "steps": [
+    { "name": "Skills 结构检查", "command": "node scripts/check-skills.mjs" },
+    { "name": "任务板 MCP 冒烟测试", "command": "node mcp/task-board/smoke.mjs" }
+  ]
+}
